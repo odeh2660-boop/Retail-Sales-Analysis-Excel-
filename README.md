@@ -46,7 +46,7 @@ I built a Star Schema using Power Pivot.
 
 I added a Date table to support time-based analysis.
 
-![Star Schema](Docs/Star schema.png)
+![Star Schema](Docs/Starschema.png)
 
 ## Dashboard
 
