@@ -46,7 +46,7 @@ I built a Star Schema using Power Pivot.
 
 I added a Date table to support time-based analysis.
 
-![Star Schema](Docs/Star_Schema.png)
+![Star Schema](Docs/Star schema.png)
 
 ## Dashboard
 
@@ -56,7 +56,7 @@ It includes sales analysis by category, brand, branch, payment method, and month
 
 Interactive filters allow users to explore the data using Slicers and a Timeline.
 
-![Retail Sales Dashboard](Docs/Dashboard.png)
+![Retail Sales Dashboard](Docs/Dashboard.jpeg)
 
 ## Data Workflow
 
@@ -68,4 +68,4 @@ The project follows these main steps:
 4. Create Pivot Tables and Charts.
 5. Build the interactive dashboard.
 
-![Data Workflow](Docs/Data_Flowchart.png)
+![Data Workflow](Docs/flowchart.png)
